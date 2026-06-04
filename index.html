@@ -1623,12 +1623,13 @@ body {
 
 /* Page enter animation for content */
 .page.active > * {
-  animation: pageContentIn 0.5s ease both;
+  /* ลบ animation ออก หรือเอาแค่ opacity */
+  animation: none;
 }
 
 @keyframes pageContentIn {
-  from { opacity: 0; transform: translate3d(0, 10px, 0); }
-  to { opacity: 1; transform: translate3d(0, 0, 0); }
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
 
 /* Soft inner glow on glass cards */
